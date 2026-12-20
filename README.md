@@ -1,9 +1,4 @@
-### Hi, I'm Jonathan. I build embedded Linux systems and firmware.
-
-I like the  arcane parts of engineering: bringing up
-unfamiliar hardware, porting drivers across kernel API changes nobody warned
-you about, and getting real-time media and displays working on devices with
-no CPU, RAM, or desktop environment to spare.
+### Hi, I'm Jonathan. Amateur engineer, full-time goof.
 
 ---
 
